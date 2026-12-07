@@ -1,0 +1,15 @@
+{
+  "name": "auto-talk",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/demo.tsx",
+    "render": "remotion render src/demo.tsx AutoTalk out/demo.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.489",
+    "remotion": "4.0.489",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  }
+}
